@@ -6,11 +6,11 @@ import { contactEmail, contactPhone, siteName, siteUrl } from "../seo/site";
 export const company = {
     brand: siteName,
     /** Registered trade name, e.g. "Example Teknoloji Ltd. Şti." */
-    legalName: "",
+    legalName: "RBA GROUP TEKNOLOJİ İTHALAT İHRACAT VE TİCARET LİMİTED ŞİRKETİ",
     /** Registered address, one line. */
-    address: "",
-    taxOffice: "",
-    taxNumber: "",
+    address: "Yeşilkent Mah. 2011. Sk. H Blok, İç Kapı No: 204, Esenyurt / İstanbul",
+    taxOffice: "Esenyurt",
+    taxNumber: "7331430846",
     /** MERSIS number or trade registry number, if any. */
     registryNumber: "",
     email: contactEmail,

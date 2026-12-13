@@ -343,6 +343,7 @@ function Footer({ linkBase = "" }: { linkBase?: string }) {
                         <a href={`/${language}/privacy`}>{t("سياسة الخصوصية")}</a>
                         <a href={`/${language}/delivery-returns`}>{t("شروط التسليم والإرجاع")}</a>
                         <a href={`/${language}/distance-sales`}>{t("اتفاقية البيع عن بُعد")}</a>
+                        <a href={`/${language}/contact`}>{t("تواصل معنا")}</a>
                         <Box component="button" type="button" onClick={openConsentSettings} sx={{ p: 0, border: 0, background: "none", cursor: "pointer" }}>{t("إعدادات الكوكيز")}</Box>
                     </Stack>
 
