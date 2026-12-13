@@ -1,5 +1,5 @@
 // The seller's identity, shown at the bottom of every legal page (About, Delivery & Returns, Distance Sales).
-// Turkish payment providers (iyzico) and the Distance Contracts Regulation expect the trade name, address and tax details
+// Turkish payment providers (iyzico, PayTR) and the Distance Contracts Regulation expect the trade name, address and tax details
 // to be visible. Fill the empty fields with the real registered details: a field left "" is simply not shown.
 import { contactEmail, contactPhone, siteName, siteUrl } from "../seo/site";
 
