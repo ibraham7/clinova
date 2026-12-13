@@ -348,9 +348,14 @@ function Footer({ linkBase = "" }: { linkBase?: string }) {
 
                     <Box className="footer-payments" sx={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 1 }}>
                         <Typography sx={{ fontSize: "0.62rem", color: "var(--clinova-rgba-245-247-250-0_42)" }}>{t("طرق الدفع الآمنة")}</Typography>
-                        {/* The official iyzico band: "iyzico ile Öde" with Mastercard, Visa, American Express and Troy. Always on a white pill so it reads on dark and light themes. */}
+                        {/* Payment providers. The official iyzico band: "iyzico ile Öde" with Mastercard, Visa, American Express and Troy. Always on a white pill so it reads on dark and light themes. */}
                         <Box sx={{ bgcolor: "#fff", borderRadius: "12px", px: 1.75, py: 1, lineHeight: 0, boxShadow: "0 0 0 1px rgba(255,255,255,0.12)" }}>
                             <Box component="img" src="/payments/iyzico-band-colored.svg" alt="iyzico ile Öde — Mastercard, Visa, American Express, Troy" width={456} height={32} loading="lazy" sx={{ display: "block", width: { xs: 280, md: 360 }, maxWidth: "100%", height: "auto" }} />
+                        </Box>
+                        {/* Second provider: PayTR. Text mark until the official logo file from the PayTR merchant panel is added to /public/payments. */}
+                        <Box aria-label="PayTR ile güvenli ödeme" sx={{ bgcolor: "#fff", borderRadius: "12px", px: 1.75, py: 0.75, display: "flex", alignItems: "center", gap: 1, boxShadow: "0 0 0 1px rgba(255,255,255,0.12)" }}>
+                            <Box component="span" sx={{ fontFamily: "Arial, Helvetica, sans-serif", fontWeight: 800, fontSize: "1rem", letterSpacing: "-0.02em", color: "#1d4f91", lineHeight: 1 }}>PayTR</Box>
+                            <Box component="span" sx={{ fontSize: "0.62rem", color: "#475569", lineHeight: 1 }}>ile güvenli ödeme</Box>
                         </Box>
                     </Box>
 
