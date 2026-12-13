@@ -6,8 +6,8 @@ import type { PrivacyText } from "./privacy";
 // The seller's name, address and tax details come from ./company.ts and are printed under each page.
 // These are drafts that describe how Clinova works (digital services, delivered online); have a lawyer review them and
 // update `legalUpdated` when the text changes.
-export type LegalSlug = "about" | "delivery-returns" | "distance-sales";
-export const legalSlugs: LegalSlug[] = ["about", "delivery-returns", "distance-sales"];
+export type LegalSlug = "about" | "delivery-returns" | "distance-sales" | "contact";
+export const legalSlugs: LegalSlug[] = ["about", "delivery-returns", "distance-sales", "contact"];
 export const legalUpdated = "2026-11-24";
 
 export const legalDocs: Record<LegalSlug, Record<SiteLanguage, PrivacyText>> = {
@@ -224,6 +224,44 @@ export const legalDocs: Record<LegalSlug, Record<SiteLanguage, PrivacyText>> = {
                 { heading: "8. Protection des données", paragraphs: ["Les données de l'acheteur sont traitées selon la politique de confidentialité publiée sur le site et la loi turque n° 6698 sur la protection des données personnelles (KVKK)."] },
                 { heading: "9. Litiges", paragraphs: ["Le droit de la République de Turquie s'applique. L'acheteur peut saisir les commissions d'arbitrage des consommateurs ou les tribunaux de la consommation de son lieu de résidence, dans les limites monétaires fixées par la loi."] },
                 { heading: "10. Entrée en vigueur", paragraphs: ["Le contrat est conclu lorsque l'acheteur valide la commande et le paiement ; une copie est envoyée par e-mail ou téléphone sur demande."] },
+            ],
+        },
+    },
+    contact: {
+        ar: {
+            title: "تواصل معنا",
+            description: "طرق التواصل مع Clinova: البريد الإلكتروني والهاتف وواتساب والعنوان.",
+            updated: "آخر تحديث",
+            sections: [
+                { heading: "كيف تصل إلينا", paragraphs: ["راسلنا على البريد الإلكتروني أو اتصل بنا أو اكتب لنا عبر واتساب، وسنرد خلال يومَي عمل. بيانات الشركة والعنوان الرسمي في أسفل هذه الصفحة."] },
+                { heading: "الدعم والاسترداد", paragraphs: ["لأي سؤال عن طلبك أو الدفع أو طلب الاسترداد، اكتب إلينا باسمك وطريقة الدفع وتاريخه، وسنعالج طلبك وفق صفحة «شروط التسليم والإرجاع»."] },
+            ],
+        },
+        en: {
+            title: "Contact us",
+            description: "How to reach Clinova: email, phone, WhatsApp and our address.",
+            updated: "Last updated",
+            sections: [
+                { heading: "How to reach us", paragraphs: ["Write to us by email, call us, or message us on WhatsApp, and we reply within two business days. The company details and registered address are at the bottom of this page."] },
+                { heading: "Support and refunds", paragraphs: ["For any question about your order, a payment or a refund request, write to us with your name, payment method and date, and we handle it under the \"Delivery and Return Terms\" page."] },
+            ],
+        },
+        tr: {
+            title: "İletişim",
+            description: "Clinova ile iletişim: e-posta, telefon, WhatsApp ve adres bilgileri.",
+            updated: "Son güncelleme",
+            sections: [
+                { heading: "Bize ulaşın", paragraphs: ["Bize e-posta ile yazabilir, telefonla arayabilir veya WhatsApp'tan mesaj gönderebilirsiniz; iki iş günü içinde yanıt veririz. Şirket bilgileri ve resmi adres bu sayfanın altındadır."] },
+                { heading: "Destek ve iade", paragraphs: ["Siparişiniz, ödemeniz veya iade talebinizle ilgili her soru için adınızı, ödeme yönteminizi ve tarihini belirterek bize yazın; talebinizi \"Teslimat ve İade Şartları\" sayfasına göre sonuçlandırırız."] },
+            ],
+        },
+        fr: {
+            title: "Contact",
+            description: "Joindre Clinova : e-mail, téléphone, WhatsApp et adresse.",
+            updated: "Dernière mise à jour",
+            sections: [
+                { heading: "Nous joindre", paragraphs: ["Écrivez-nous par e-mail, appelez-nous ou envoyez-nous un message sur WhatsApp ; nous répondons sous deux jours ouvrés. Les informations de la société et l'adresse officielle figurent en bas de cette page."] },
+                { heading: "Assistance et remboursements", paragraphs: ["Pour toute question sur votre commande, un paiement ou une demande de remboursement, écrivez-nous en indiquant votre nom, le mode de paiement et la date ; nous traitons votre demande selon la page « Livraison et retours »."] },
             ],
         },
     },
