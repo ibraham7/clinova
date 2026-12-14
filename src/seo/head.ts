@@ -252,14 +252,12 @@ export function headTags(head: PageHead) {
     const graph = JSON.stringify({ "@context": "https://schema.org", "@graph": head.jsonLd }).replace(/</g, "\\u003c");
     return [
         `<title>${escapeHtml(head.title)}</title>`,
-        meta("name", "description", head.description),
         `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />`,
         `<link rel="canonical" href="${head.canonical}" />`,
         ...head.alternates.map((alternate) => `<link rel="alternate" hreflang="${alternate.hreflang}" href="${alternate.href}" />`),
         meta("property", "og:type", head.ogType),
         meta("property", "og:site_name", siteName),
         meta("property", "og:title", head.title),
-        meta("property", "og:description", head.description),
         meta("property", "og:url", head.canonical),
         meta("property", "og:image", head.ogImage),
         meta("property", "og:image:width", "1200"),
