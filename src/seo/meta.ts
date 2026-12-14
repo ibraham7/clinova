@@ -4,19 +4,19 @@ import type { SiteLanguage } from "../i18n";
 export const homeMeta: Record<SiteLanguage, { title: string; description: string }> = {
     ar: {
         title: "Clinova | تسويق العيادات ونظام CRM ومتابعة المرضى",
-        description: "Clinova شريكك في نمو العيادات: تسويق وجذب مرضى، ومبيعات وكول سنتر طبي، ونظام CRM، إضافة إلى الحضور الرقمي وSEO، وإدارة السمعة والتقييمات، والسوشيال ميديا والهوية.",
+        description: "نظام نمو متكامل للعيادات: جذب مرضى جدد، CRM، رد واتساب 24/7، حجز ومتابعة المرضى. اطلب عرضًا مجانيًا.",
     },
     en: {
         title: "Clinova | Clinic Marketing, CRM & Patient Follow-Up",
-        description: "Clinova grows clinics: patient marketing, medical sales and call center, patient CRM, website and SEO, reputation and reviews, social media and branding.",
+        description: "All-in-one growth system for clinics: patient marketing, CRM, 24/7 WhatsApp replies, booking and follow-up. Get a free demo.",
     },
     tr: {
         title: "Clinova | Klinik Pazarlama, CRM ve Hasta Takibi",
-        description: "Clinova klinikleri büyütür: hasta pazarlaması, tıbbi satış ve çağrı merkezi, hasta CRM'i, web sitesi ve SEO, itibar ve yorum yönetimi, sosyal medya.",
+        description: "Klinikler için bütünleşik büyüme sistemi: hasta pazarlaması, CRM, 7/24 WhatsApp yanıtı, randevu ve takip. Ücretsiz demo alın.",
     },
     fr: {
         title: "Clinova | Marketing médical, CRM et suivi des patients",
-        description: "Clinova fait croître les cliniques : marketing patients, centre d'appels médical, CRM, site web et SEO, réputation et avis, réseaux sociaux et marque.",
+        description: "Système de croissance tout-en-un pour cliniques : marketing patients, CRM, WhatsApp 24/7, rendez-vous et suivi. Démo gratuite.",
     },
 };
 
