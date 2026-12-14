@@ -264,8 +264,6 @@ export function headTags(head: PageHead) {
         meta("property", "og:image", head.ogImage),
         meta("property", "og:image:width", "1200"),
         meta("property", "og:image:height", "630"),
-        meta("property", "og:image:type", "image/jpeg"),
-        meta("property", "og:image:alt", head.title),
         meta("property", "og:locale", head.ogLocale),
         ...head.ogLocaleAlternates.map((locale) => meta("property", "og:locale:alternate", locale)),
         ...(head.article ? [meta("property", "article:published_time", head.article.published), meta("property", "article:modified_time", head.article.modified)] : []),

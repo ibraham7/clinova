@@ -3,7 +3,7 @@ import type { SiteLanguage } from "../i18n";
 // Search titles stay under ~60 characters and descriptions under ~160 where the language allows.
 export const homeMeta: Record<SiteLanguage, { title: string; description: string }> = {
     ar: {
-        title: "Clinova | تسويق العيادات ونظام CRM ومتابعة المرضى",
+        title: "Clinova | تسويق العيادات وجذب المرضى",
         description: "نظام نمو متكامل للعيادات: جذب مرضى جدد، CRM، رد واتساب 24/7، حجز ومتابعة المرضى. اطلب عرضًا مجانيًا.",
     },
     en: {
