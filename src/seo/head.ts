@@ -109,7 +109,7 @@ export function buildHead(route: Route, lang: SiteLanguage): PageHead {
         dir: lang === "ar" ? "rtl" as const : "ltr" as const,
         canonical,
         alternates,
-        ogImage: `${siteUrl}/og/clinova-${lang}.png`,
+        ogImage: `${siteUrl}/og/clinova-${lang}.jpg`,
         ogLocale: ogLocales[lang],
         ogLocaleAlternates: available.filter((code) => code !== lang).map((code) => ogLocales[code]),
         verification: [
@@ -264,7 +264,7 @@ export function headTags(head: PageHead) {
         meta("property", "og:image", head.ogImage),
         meta("property", "og:image:width", "1200"),
         meta("property", "og:image:height", "630"),
-        meta("property", "og:image:type", "image/png"),
+        meta("property", "og:image:type", "image/jpeg"),
         meta("property", "og:image:alt", head.title),
         meta("property", "og:locale", head.ogLocale),
         ...head.ogLocaleAlternates.map((locale) => meta("property", "og:locale:alternate", locale)),

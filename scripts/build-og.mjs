@@ -112,9 +112,11 @@ for (const [lang, c] of Object.entries(content)) {
     await page.setContent(html(c), { waitUntil: "load" });
     await page.evaluate(() => document.fonts.ready);
     const out = path.join(root, `public/og/clinova-${lang}.png`);
+    const jpg = path.join(root, `public/og/clinova-${lang}.jpg`);
+    await page.screenshot({ path: jpg, type: "jpeg", quality: 90 });
     await page.screenshot({ path: out, type: "png" });
     // WhatsApp skips preview images over ~300 KB: palette-quantize with dithering (python3 + Pillow).
     execFileSync("python3", ["-c", "import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert('RGB').quantize(256,dither=Image.FLOYDSTEINBERG);im.save(sys.argv[1],optimize=True)", out]);
-    console.log(lang, Math.round(statSync(out).size / 1024) + " KB");
+    console.log(lang, Math.round(statSync(out).size / 1024) + " KB png,", Math.round(statSync(jpg).size / 1024) + " KB jpg");
 }
 await browser.close();
