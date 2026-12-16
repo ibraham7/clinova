@@ -5,6 +5,7 @@
 // and only after the visitor accepts cookies (./consent).
 import { visitorTrackingAllowed } from "./allowed";
 import { adConsentGiven } from "./consent";
+import { gtmEvent } from "./gtm";
 
 type Fbq = ((...args: unknown[]) => void) & { callMethod?: (...args: unknown[]) => void; queue: unknown[]; loaded: boolean; version: string; push: unknown };
 declare global { interface Window { fbq?: Fbq; _fbq?: Fbq } }
@@ -29,5 +30,6 @@ export function startPixel() {
 
 /** A standard Meta event (Lead, Contact…); does nothing when the pixel is off. */
 export function pixelEvent(name: "Lead" | "Contact" | "ViewContent", params?: Record<string, string | number>) {
+    gtmEvent(name, params);
     if (active) window.fbq?.("track", name, params ?? {});
 }
