@@ -11,6 +11,7 @@ import Root from "./Root";
 import { parseRoute } from "./routes";
 import { startTracking } from "./analytics/track";
 import { startPixel } from "./analytics/pixel";
+import { startGtm } from "./analytics/gtm";
 import { startGoogleTag } from "./analytics/gtag";
 import { startClarity } from "./analytics/clarity";
 import { whenConsented } from "./analytics/consent";
@@ -41,4 +42,4 @@ requestAnimationFrame(() => (window as unknown as { __clinovaMounted?: () => voi
 startTracking();
 // The Meta ad pixel, the Google Ads tag and Microsoft Clarity: same exclusions as the statistics, and only once the
 // visitor accepts cookies in the banner (right away for a visitor who accepted before).
-whenConsented(() => { startPixel(); startGoogleTag(); startClarity(); });
+whenConsented(() => { startPixel(); startGoogleTag(); startGtm(); startClarity(); });
