@@ -73,7 +73,7 @@
 
 ## بكسل Meta (إعلانات فيسبوك وإنستغرام)
 
-بكسل Clinova (`3376997799146777`) مضبوط في `vite.config.ts` ويعمل افتراضيًا. لتغييره بلا كود: ضع رقمًا آخر في Netlify باسم `VITE_META_PIXEL_ID` (أو `off` لإيقافه) ثم Deploys ← Trigger deploy. يعمل فقط حيث تعمل إحصاءات الموقع (ليس في /admin ولا وضع التعديل ولا متصفحات الفريق ولا مع Global Privacy Control). الأحداث: `PageView`، و`Contact` عند الضغط على واتساب أو الهاتف أو الإيميل، و`Lead` عند إكمال الاستبيان (`trial_survey`) أو تحميل البروفايل (`company_profile_download`). بطاقة «حالة الربط» تعرض الرقم المضبوط. 
+بكسل Clinova (`1546653070850531`) مضبوط في `vite.config.ts` ويعمل افتراضيًا. لتغييره بلا كود: ضع رقمًا آخر في Netlify باسم `VITE_META_PIXEL_ID` (أو `off` لإيقافه) ثم Deploys ← Trigger deploy. يعمل فقط حيث تعمل إحصاءات الموقع (ليس في /admin ولا وضع التعديل ولا متصفحات الفريق ولا مع Global Privacy Control). الأحداث: `PageView`، و`Contact` عند الضغط على واتساب أو الهاتف أو الإيميل، و`Lead` عند إكمال الاستبيان (`trial_survey`) أو تحميل البروفايل (`company_profile_download`). بطاقة «حالة الربط» تعرض الرقم المضبوط. 
 
 ## الأمان
 
